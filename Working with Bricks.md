@@ -31,6 +31,21 @@ de:
 * Implement the `fulltext` method on your brick, return anything you want to be searchable.
 * Customize the edit form behaviour of your brick by overriding methods like `to_style_class?`. See the `Brick` and `BrickList` files for more methods.
 
+### Use the Qbrick ImageBrickImageUploader for your own Brick
+
+Qbrick has a module called `ImageUploaderMounting`. This module mounts the ImageBrickImageUploader
+and includes a callback method which handles that the image sizes will be updated after save.
+
+```ruby
+class CustomBrick < Brick
+  include Qbrick::ImageUploaderMounting
+  ...
+end
+```
+
+If you do not include this module, then the images will not be changed when selecting one of your own image
+sizes. See "Configuring the image brick" for more details on creating your own image sizes.
+
 ## Configuring Grid settings for Bricks
 
 Include the Qbrick::Gridded Module on every Brick you want to display in a grid. Default grid options are 1 to 12 (representing columns) wich can be configured via the class method `available_grid_sizes` (should return an array of integers).
