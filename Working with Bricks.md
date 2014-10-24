@@ -78,3 +78,25 @@ class Dummy < ActiveRecord::Base
   placeholder_templates 'some_template', 'some_other_template'
 end
 ```
+
+## Mixing Custom Models/Views/Controllers with qBrick Pages
+
+Use the custom page type:
+
+Custom pages behave almost like redirect pages except that they can have content and meta tags like normal pages.
+
+What can you use this for: To redirect to a custom controller that does whatever you want and still have CMS content along side it. Example usage in a host app:
+
+In Custom Controller that page redirects to:
+```ruby
+  def index
+    # could also be extracted into before_action
+    @page = Qbrick::Page.find(session[:qbrick_referrer]) if session[:qbrick_referrer]
+    @somestuff = Somestuff.new
+  end
+```
+
+View:
+```
+= render file: 'qbrick/pages/show'
+```
