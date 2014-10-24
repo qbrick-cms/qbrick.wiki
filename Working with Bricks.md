@@ -38,3 +38,15 @@ add_column :your_awesome_brick, :col_count, :integer, default: 0
 de:
   your_partial: Your Partial
 ```
+
+## Invalidating placeholder bricks containing other models on model changes
+
+Include the TouchPlaceholders module if your model is used within a
+placeholder brick and define which templates it appears in:
+
+```ruby
+class Dummy < ActiveRecord::Base
+  include Qbrick::TouchPlaceholders
+  placeholder_templates 'some_template', 'some_other_template'
+end
+```
