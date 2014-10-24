@@ -1,1 +1,1 @@
-![qBrick Logo](https://github.com/screenconcept/qbrick.wiki/blob/master/logo.png)
+![qBrick Logo](https://raw.githubusercontent.com/wiki/screenconcept/qbrick/logo.png)
