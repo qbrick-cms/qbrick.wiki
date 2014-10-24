@@ -43,8 +43,7 @@ class CustomBrick < Brick
 end
 ```
 
-If you do not include this module, then the images will not be changed when selecting one of your own image
-sizes. See "Configuring the image brick" for more details on creating your own image sizes.
+If you do not include this module, then the images will not be changed when selecting one of your own image.
 
 ## Configuring Grid settings for Bricks
 
