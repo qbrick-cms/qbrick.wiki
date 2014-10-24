@@ -1,5 +1,3 @@
-# Site Settings
-
 Use Site Settings for key-value like configuration you want to provide via the
 qBrick Backend.  A few default settings are already provided by qBrick at the
 start and can be changed via the Settings Menu.
