@@ -1,1 +1,1 @@
-Welcome to the qbrick wiki!
+![qBrick Logo](https://github.com/screenconcept/qbrick.wiki/blob/master/logo.png)
